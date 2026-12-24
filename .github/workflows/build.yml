@@ -10,7 +10,7 @@ jobs:
       - uses: subosito/flutter-action@v2
         with: {channel: stable}
       - run: |
-          unzip tv_remote.zip
+          unzip "tv_remote (1).zip"
           cd tv_remote
           flutter create .
           sed -i 's|<application|<uses-permission android:name="android.permission.INTERNET"/>\n    <application|' android/app/src/main/AndroidManifest.xml
